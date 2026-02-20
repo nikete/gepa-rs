@@ -1,0 +1,12 @@
+[package]
+name = "gepa-rs"
+version = "0.1.0"
+edition = "2021"
+description = "GEPA — Generalized Evolutionary Prompt Architecture (Rust port). LLM-driven reflective optimization of text artifacts."
+license = "MIT"
+repository = "https://github.com/nikete/gepa-rs"
+keywords = ["optimization", "llm", "prompt-engineering", "evolutionary"]
+categories = ["algorithms", "science"]
+
+[dependencies]
+serde_json = "1.0"
